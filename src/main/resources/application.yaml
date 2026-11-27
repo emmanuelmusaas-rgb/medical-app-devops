@@ -1,0 +1,18 @@
+spring:
+  application:
+    name: medical-web-app
+  datasource:
+    url: jdbc:mysql://localhost:3306/medicaldb?createDatabaseIfNotExist=true
+    username: root
+    password:
+    driver-class-name: com.mysql.cj.jdbc.Driver
+  jpa:
+    show-sql: true
+    hibernate:
+      # crée/met à jour les tables à partir des entités
+      ddl-auto: update
+  sql:
+    init:
+      mode: always
+server:
+  port: 9090
